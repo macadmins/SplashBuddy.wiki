@@ -83,14 +83,13 @@ postInstallAssetPath | String | Relative path to script |
 </dict>
 ```
 
-Key         | Type | Use     |
-------------|------|---------|
-canContinue | Bool | Continue button will activate when *all* applications with `canContinue = false` are installed |
-description | String | Second line displayed to the user |
-displayName | String | Name of the application, displayed to the user |
-iconRelativePath | String | filename for icon |
-packageName | String | Name of package (`NAME-VERSION.pkg`) | 
-
+Key         | Type | Use     | Example |
+------------|------|---------|---------|
+canContinue | Bool | Continue button will activate when *all* applications with `canContinue = false` are installed (_Can_ the user _continue_ if this software is not yet installed? YES/NO) | true |
+displayName | String | Name of the application, displayed to the user | Google Chrome |
+description | String | Second line displayed to the user | Browser |
+iconRelativePath | String | filename for icon | googlechrome.png |
+packageName | String | Name of package ( from the convention `NAME-VERSION.pkg` -- use only NAME) | GoogleChrome |
 
 ## Assets
 
