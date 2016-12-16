@@ -12,20 +12,13 @@ These components are required for CasperSplash to Execute properly:
 
 ##Launching at the right time
 
-This is were things are a bit tricky. CasperSplash should be launched:
+This is were things are a bit tricky. CasperSplash should be launched when user is logged in.
 
-- As a local user (501)
-- Preferrably after Setup Assistant
-
-We don't control when CasperSplash will be installed and launch. I've seen it start during setup assistant as _mbsetupuser. 
-
-My current setup is:
-
-1. Install CasperSplash, Assets and Plist
-2. Setup a LaunchAgent that will start if `currentuser = 501` and `Finder is running`
-
+CasperSplash can launch at any time after the Setup Assistant User Creation step. It can even launch above Setup Assistant. 
 
 ![CasperSplash Launch Diagram](CasperSplash-launch.png)
+
+One way to check for this is to [Create a LaunchDaemon](Setting-up-LaunchDaemon.md)
 
 ## Package structure
 
