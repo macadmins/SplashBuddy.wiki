@@ -42,7 +42,7 @@ If yes, it will execute CasperSplash. Make sure you touch `~/Library/.CasperSpla
 
 ### /Library/CasperSplash/CasperSplash.launch.sh
 
-```xml
+```bash
 #!/bin/bash
 plist="/Library/LaunchDaemons/io.fti.CasperSplash.launch.plist"
 
