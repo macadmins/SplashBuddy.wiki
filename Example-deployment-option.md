@@ -12,5 +12,5 @@ Next we are going to build the App for use, note that at this stage you can modi
 2. Check this page in the wiki to build the App - https://github.com/ftiff/CasperSplash/wiki/CasperSplash-Development
 3. Once you have built the app lets go ahead and find it and move it to our CasperSplash folder. Expand the Casper Splash project file and check in the 'Products" folder for your new app > Right click > Open in finder > Copy to our folder.
 
-![](http://imgur.com/a/GqYkj)
+[Imgur](http://i.imgur.com/gV5wKQ1.png)
 
