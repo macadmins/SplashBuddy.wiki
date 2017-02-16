@@ -15,7 +15,7 @@ Next we are going to build the App for use, note that at this stage you can modi
 
 1. Browse to the extracted directory and open 'CasperSplash.xcodeproj'- Note: You need xCode to open this.
 2. Check this page in the wiki to build the App - https://github.com/ftiff/CasperSplash/wiki/CasperSplash-Development
-3. Once you have built the app lets go ahead and find it and move it to our CasperSplash folder. Expand the Casper Splash project file and check in the 'Products" folder for your new app > Right click > Open in finder > Copy to our folder.
+3. Once you have built the app lets go ahead and find it and move it a new CasperSplash folder for our project. Expand the Casper Splash project file and check in the 'Products" folder for your new app > Right click > Open in finder > Copy to a new folder.
 
 ![](http://i.imgur.com/gV5wKQ1.png)
 
