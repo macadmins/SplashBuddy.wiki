@@ -1,6 +1,6 @@
-This page is to show you one way you can use CasperSplash in your environment. This deployment revolves around triggering after a DEP enrolment and a simple script with custom triggers.
+This page is to show you one way you can use CasperSplash in your environment. This deployment revolves around triggering after a DEP enrollment and a simple script with custom triggers.
 
-NOTE: This deployment does **not **use the progress indicators as it is not suitable in our environment. 
+NOTE: This deployment does **not** use the progress indicators as it is not suitable in our environment. 
 
 
 # Getting started
@@ -8,5 +8,5 @@ NOTE: This deployment does **not **use the progress indicators as it is not suit
 Firstly, clone the repo and extract to a directory of choice. 
 Next we are going to build the App for use, note that at this stage you can modify the app if you wish to do so. In my case I've modified some of the text and colours to match my environment however I wont show this in this tutorial.
 
-     1. Browse to the extracted directory and open 'CasperSplash.xcodeproj'- Note: You need xCode to open this.
-     2. Check this page in the wiki to build your App. 
+1. Browse to the extracted directory and open 'CasperSplash.xcodeproj'- Note: You need xCode to open this.
+2. Check this page in the wiki to build the App - https://github.com/ftiff/CasperSplash/wiki/CasperSplash-Development
