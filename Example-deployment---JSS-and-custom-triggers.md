@@ -24,7 +24,9 @@ For ease of use and you you guys I added an icon to my app before building.
 # Planning your packages and JSS
 
 The next stage is for you to plan which packages you want to deploy on enrolment. In my case i had a small list for testing purposes which already had policies in our JSS. I went to each one and setup a custom trigger. Custom triggers allow you to download packages with easy to remember names from the command line. 
+
 `sudo jamf policy -event YourCustomTrigger`
+
 Once I had setup a few of these I created the CasperSplash policy, scoped it to my staff DEP machines and configured it to run "on enrolment". Leave the package section alone for now, we will go back and add it in later once created.
 
 
