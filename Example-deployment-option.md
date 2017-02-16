@@ -1,6 +1,11 @@
-This page is to show you one way you can use CasperSplash in your environment. This deployment revolves around triggering after a DEP enrollment and a simple script with custom triggers.
+This page is to show you one way you can use CasperSplash in your environment. 
 
-NOTE: This deployment does **not** use the progress indicators as it is not suitable in our environment. 
+This deployment revolves around: 
+> Triggering CS after a DEP enrolment
+> Running a small script that runs custom triggers in our JSS
+> Allowing your user to go get Coffee and wait until the process is done or allowing them to get along with their work.
+
+NOTE: This deployment does **not** use the progress indicators as it is not suitable in my environment. 
 
 
 # Getting started
