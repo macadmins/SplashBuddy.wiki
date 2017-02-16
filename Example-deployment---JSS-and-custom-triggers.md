@@ -27,7 +27,7 @@ The next stage is for you to plan which packages you want to deploy on enrolment
 
 `sudo jamf policy -event YourCustomTrigger` 
 
-Here's an example of one of mine. Note I've added in "CS_", this is because I have a different naming technique for our custom triggers (he have a fair few!).
+Here's an example of one of mine. Note I've added in "CS_", this is because I have a different naming technique for our custom triggers (we have a fair few!).
 
 ![](http://i.imgur.com/XcGcyNM.png)
 
