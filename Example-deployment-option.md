@@ -14,3 +14,4 @@ Next we are going to build the App for use, note that at this stage you can modi
 
 ![](http://i.imgur.com/gV5wKQ1.png)
 
+For ease of use and you you guys I added an icon to my app before building. 
