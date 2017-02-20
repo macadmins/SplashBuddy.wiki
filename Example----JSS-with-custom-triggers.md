@@ -28,12 +28,12 @@ The next stage is for you to plan which packages you want to deploy on with CS. 
 
 `sudo jamf policy -event YourCustomTrigger` 
 
-Here's an example of one of mine. Note I've added in "CS_", this is because I have a different naming technique for our custom triggers (we have a fair few!).
+Here's an example of one of mine. Note I've added in "_CS", this is because I have a different naming technique for our custom triggers.
 
 ![](http://i.imgur.com/XcGcyNM.png)
 
 With custom triggers it makes it really each for us to setup a script that will run with CasperSplash to pull the required software from the JSS.
 
-Once I had setup a few of these I created the CasperSplash policy, scoped it to my staff DEP machines and configured it to run "on enrolment". Leave the package section alone for now, we will go back and add it in later once created.
+Once you have setup a few of these you can create the CasperSplash policy, scoped it to DEP machines and configure it to run "on enrolment". Leave the package section alone for now, we will go back and add it in later once created. Remember not to mark it active until you are ready. Else you may have machines attempting to run the policy if you are in a multi-engineer environment like me. 
 
 
