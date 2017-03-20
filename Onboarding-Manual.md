@@ -10,6 +10,7 @@ For the end-user, the process will look like this:
 4. After a few seconds, CasperSplash will appear. It will show progress on the installation of software and give user additional information
 5. When all the critical software is installed, user can click on "Continue" and start working!
 
+
 ## From a MacAdmin perspective
 
 SplashBuddy relies on:
