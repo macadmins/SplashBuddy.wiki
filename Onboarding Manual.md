@@ -1,15 +1,26 @@
 # Onboarding Manual
 
+## From an end-user perspective
+
+For the end-user, the process will look like this:
+
+1. Computer will arrive sealed
+2. When powering it on, it will display the standard Setup Assistant, but ask for a LDAP Login/Password
+3. After the usual Setup Assistant panes, user will arrive on the desktop
+4. After a few seconds, CasperSplash will appear. It will show progress on the installation of software and give user additional information
+5. When all the critical software is installed, user can click on "Continue" and start working!
+
+## From a MacAdmin perspective
 SplashBuddy relies on:
 
-* Local preferences and assets
-* Jamf Pro correctly configured
+1. Configuring and packaging SplashBuddy
+2. Configuring the JSS
 
 ## Overview
 
 ### Jamf Policies
 
-After successful enrollment, the "enrollmentComplete" trigger will fire. Every policy with this trigger and scoped to the current machine will execute alphanumerically.
+After successful enrollment, the `enrollmentComplete` trigger will fire. Every policy with this trigger and scoped to the current machine will execute alphanumerically.
 
 Tip: Prefix policies with a two digit number. This will be used someday to show a progress bar.
 
@@ -27,7 +38,7 @@ The SplashBuddy policy will download and install SplashBuddy. It will then load 
 
 ### SplashBuddy LaunchAgent
 
-The LaunchAgent is responsible for launching SplashBuddy at the right time. It will fire at login and every 10 second. When the use click on "Continue" (or use CMD+ALT+Q), an empty file will be set at ~/Library/Containers/io.fti.SplashBuddy/Data/Library/.SplashBuddyDone and SplashBuddy will not relaunch.
+The LaunchAgent is responsible for launching SplashBuddy at the right time. It will fire at login and every 10 second. When the use click on "Continue" (or use CMD+ALT+Q), an empty file will be set at `~/Library/Containers/io.fti.SplashBuddy/Data/Library/.SplashBuddyDone` and SplashBuddy will not relaunch.
 
 Tip: this allows you to reboot the computer in the middle of the process.
 
@@ -39,11 +50,11 @@ Note: LaunchAgent will still run the script. Make sure you uninstall it.
 
 ### SplashBuddy Internals
 
-At launch, SplashBuddy will read the preferences and setup the view. It will then parse /var/log/jamf.log and modify the Software data accordingly. 
+At launch, SplashBuddy will read the preferences and setup the view. It will then parse `/var/log/jamf.log` and modify the Software data accordingly. 
 
 When all critical software is installed, the "Continue" button will activate.
 
-Clicking on the "Continue" button will create an empty file at ~/Library/Containers/io.fti.SplashBuddy/Data/Library/.SplashBuddyDone and quit the application.
+Clicking on the "Continue" button will create an empty file at `~/Library/Containers/io.fti.SplashBuddy/Data/Library/.SplashBuddyDone` and quit the application.
 
 ![][4]
 
@@ -53,11 +64,11 @@ Clicking on the "Continue" button will create an empty file at ~/Library/Contain
 
 I created a simple-ish way to deploy SplashBuddy. It will:
 
-1. Install the preferences file in /Library/Preferences/io.fti.SplashBuddy.plist
-1. Install all the assets in /Library/Application Support/SplashBuddy/
+1. Install the preferences file in `/Library/Preferences/io.fti.SplashBuddy.plist`
+1. Install all the assets in `/Library/Application Support/SplashBuddy/`
 1. Install a LaunchAgent
 1. Launch SplashBuddy 
-1. Relaunch SplashBuddy every 10 seconds as soon as user is logged in, until user clicked on Continue button (note: you can also touch ~/Library/Containers/io.fti.SplashBuddy/Data/Library/.SplashBuddyDone or sudo launchctl remove io.fti.SplashBuddy)
+1. Relaunch SplashBuddy every 10 seconds as soon as user is logged in, until user clicked on Continue button (note: you can also touch `~/Library/Containers/io.fti.SplashBuddy/Data/Library/.SplashBuddyDone` or `sudo launchctl remove io.fti.SplashBuddy`)
 
 Note: it's your responsibility to uninstall SplashBuddy!
 
@@ -73,7 +84,7 @@ Note: it's your responsibility to uninstall SplashBuddy!
 
 ### SplashBuddy Assets
 
-Navigate to payload/Library/Application Support/SplashBuddy 
+Navigate to `payload/Library/Application Support/SplashBuddy` 
 
 Here reside:
 
@@ -88,7 +99,7 @@ Here reside:
 
 ### Edit Preferences (1)
 
-In payload/Library/Preferences you will find io.fti.SplashBuddy.plist
+In `payload/Library/Preferences` you will find `io.fti.SplashBuddy.plist`
 
 This is a Property List (plist) in XML format which contains:
 
@@ -108,7 +119,7 @@ Each software reside in the "applicationsArray" and have the following keys:
 * **canContine**: can the process continue before this software is installed?
 * **description**: the second display line (see next screenshot)
 * **displayName**: the name of the software
-* **iconRelativePath**: a 32x32px PNG icon residing in /Library/Application Support/SplashBuddy/
+* **iconRelativePath**: a 32x32px PNG icon residing in `/Library/Application Support/SplashBuddy/`
 * **packageName**: the name of the package (currently it is [packageName]-version.pkg -- eg. "Google Chrome-57.0.2987.98.pkg" needs "Google Chrome")
 1. Select "0"
 1. Copy and Paste to use this as a template. Do not modify the Class.
@@ -126,13 +137,13 @@ Each software reside in the "applicationsArray" and have the following keys:
 
 ### Modifying HTML
 
-In payload/Library/Application Support/SplashBuddy/ reside presentation.html and the localizations (presentation_XX.html).
+In `payload/Library/Application Support/SplashBuddy/` reside presentation.html and the localizations (presentation_XX.html).
 
 The localizations are optional. If you don't want to use a localization, delete the file. "presentation.html" is mandatory and correspond to english.
 
 Providing or not a localized HTML file won't affect the localization of the rest of the display.
 
-You can embed any reference (images and CSS) into payload/Library/Application Support/SplashBuddy/. You can use subfolders, but do not reference outside of this folder (use relative paths).
+You can embed any reference (images and CSS) into `payload/Library/Application Support/SplashBuddy/`. You can use subfolders, but do not reference outside of this folder (use relative paths).
 
 ![][10]
 
@@ -165,7 +176,7 @@ You then need to create the policies. I suggest the following:
 
 Other ways:
 
-* Create a postinstall script in SplashBuddy package that will launch every other policy with "sudo jamf policy -trigger XXXXX"
+* Create a postinstall script in SplashBuddy installation package that will launch every other policy with `jamf policy -trigger XXXXX`
 * Use only SplashBuddy in the Enrollment Trigger, then the rest in "Recurring Check-In/Ongoing" with the right Smart Group Scope (great to recover from a failed enrollment).
 
 ![][12]
