@@ -11,7 +11,7 @@ For the end-user, the process will look like this:
 5. When all the critical software is installed, user can click on "Continue" and start working!
 
 
-## From a MacAdmin perspective
+## From a MacAdmin perspective
 
 SplashBuddy relies on:
 
