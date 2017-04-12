@@ -1,4 +1,4 @@
-Welcome to the CasperSplash wiki!
+Welcome to the SplashBuddy wiki!
 
 Table of contents is on the right ------------------------------------------>
 
