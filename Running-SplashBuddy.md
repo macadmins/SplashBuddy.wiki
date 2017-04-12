@@ -92,7 +92,7 @@ Standard HTML file. You can use CSS and Javascript. Refrain from using remote co
 
 ### Icon files
 
-Use 128x128 png files. 
+Use 128x128px png files. 
 
 ### Postinstall Script
 
