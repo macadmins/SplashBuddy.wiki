@@ -1,7 +1,7 @@
 This page is to show you one way you can use CasperSplash (CS) in your environment. 
 
 This deployment revolves around: 
-* Triggering CS after a DEP enrolment.
+* Triggering CS after a DEP enrollment.
 * Running a small script that runs custom triggers in our JSS.
 * Allowing your user to go get Coffee and wait until the process is done or allowing them to get along with their work.
 * Totally hands off deployment so your helpdesk has an easy life. 
@@ -34,6 +34,6 @@ Here's an example of one of mine. Note I've added in "_CS", this is because I ha
 
 With custom triggers it makes it really each for us to setup a script that will run with CasperSplash to pull the required software from the JSS.
 
-Once you have setup a few of these you can create the CasperSplash policy, scoped it to DEP machines and configure it to run "on enrolment". Leave the package section alone for now, we will go back and add it in later once created. Remember not to mark it active until you are ready. Else you may have machines attempting to run the policy if you are in a multi-engineer environment like me. 
+Once you have setup a few of these you can create the CasperSplash policy, scoped it to DEP machines and configure it to run "on enrollment". Leave the package section alone for now, we will go back and add it in later once created. Remember not to mark it active until you are ready. Else you may have machines attempting to run the policy if you are in a multi-engineer environment like me. 
 
 
