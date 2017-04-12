@@ -1,7 +1,7 @@
 # Onboarding Manual
 
 ## Why SplashBuddy? 
-After enrolling a Mac client with Jamf Pro, the user usually gets no feedback on the policies and installations running in the background. This can be a frustrating experience for the user, applications and settings are ‘missing’. SpalshBuddy solves this problem by showing the user a customizable screen with progress markers right after enrollment.
+After enrolling a Mac client with Jamf Pro, the user usually gets no feedback on the policies and installations running in the background. This can be a frustrating experience for the user, applications and settings are ‘missing’. SplashBuddy solves this problem by showing the user a customizable screen with progress markers right after enrollment.
 
 ## From an end-user perspective
 
@@ -10,7 +10,7 @@ For the end-user, the process will look like this:
 1. Computer will arrive sealed
 2. When powering it on, it will display the standard Setup Assistant, but ask for a LDAP Login/Password
 3. After the usual Setup Assistant panes, user will arrive on the desktop
-4. After a few seconds, CasperSplash will appear. It will show progress on the installation of software and give user additional information
+4. After a few seconds, SplashBuddy will appear. It will show progress on the installation of software and give user additional information
 5. When all the critical software is installed, user can click on "Continue" and start working!
 
 
@@ -126,8 +126,8 @@ Here reside:
 1. The SplashBuddy application: (`SplashBuddy.app`)
 1. The script that will launch SplashBuddy:  `SplashBuddy.launch.sh` (called by the LaunchAgent)
 1. The HTML page that will be displayed to the user: `presentation.html` (and optional localizations: `presentation_XX.html`, where XX is the two letter language code)
-1. Application icons (32x32 in PNG format)
-1. The payload also contains a LaunchAgents folder with the launchd plist and a Preferences folder with preferences file: `io.fti.SplashBuddy.plist`
+1. Application icons (128x128px in PNG format)
+1. The payload also contains a LaunchAgents folder with the launchd plist and a Preferences folder with the preference file: `io.fti.SplashBuddy.plist`
 
 ![][6]
 
@@ -154,10 +154,10 @@ The `applicationsArray` key contains an array (list) of the policies (installati
 
 Each item in the list is a dictionary (dict) and has the following keys:
 
-* **canContine**: is this a required step, i.e. can the process continue before this software is installed?
+* **canContinue**: is this a required step, i.e. can the process continue before this software is installed?
 * **description**: the second display line (see next screenshot). Can be used for more detail
 * **displayName**: the name of the software
-* **iconRelativePath**: a 32x32px PNG icon residing in `/Library/Application Support/SplashBuddy/`
+* **iconRelativePath**: a 128x128px PNG icon residing in `/Library/Application Support/SplashBuddy/`
 * **packageName**: the name of the package (currently it is [packageName]-version.pkg -- eg. "Google Chrome-57.0.2987.98.pkg" needs "Google Chrome”)
 
 1. Select the first item in the list, labeled "0"
@@ -165,7 +165,7 @@ Each item in the list is a dictionary (dict) and has the following keys:
 3. Change the values of the keys in the new items to match the installation policies in Jamf Pro
 4. Keep the items in the same order as the installation policies in the JSS (note: the index number won't change -- double check with the XML at the bottom of the window)
 
-There is another key, `htmlPath`. It points to the name of the html file you want to use. By default it is `presentation.html`. This HTML file and all its assets must be located in `/Library/Application Support/SplashBuddy/`.
+There is another key, `htmlPath`. It points to the name of the HTML file you want to use. By default it is `presentation.html`. This HTML file and all its assets must be located in `/Library/Application Support/SplashBuddy/`.
 
 ![][8]
 
@@ -181,7 +181,7 @@ TODO: show all three items
 ### Modifying HTML
 
 The `presentation.html` in `payload/Library/Application Support/SplashBuddy/` is displayed in the large pane on the left of the SplashBuddy window.
-The localizations (`presentation_XX.html`) are optional. If you don't want to use a localization, delete the file. However, if the system is set to a different language before SplashBuddy launches, The interface of SplashBuddy will be localized, even if a localized `presentation_XX.html` is missing. This might look odd, so you want to anticipate this and provide the localization.
+The localizations (`presentation_XX.html`) are optional. If you don't want to use a localization, delete the file. However, if the system is set to a different language before SplashBuddy launches then the interface of SplashBuddy will be localized, even if a localized `presentation_XX.html` is missing. This might look odd, so you want to anticipate this and provide the localization.
 
 `presentation.html` is mandatory and used for the default macOS language (English).
 
