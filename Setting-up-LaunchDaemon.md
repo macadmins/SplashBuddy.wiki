@@ -1,21 +1,21 @@
-CasperSplash policy can be executed at any time after the Setup Assistant User Creation step. It can also execute above the Setup Assistant. 
+SplashBuddy policy can be executed at any time after the Setup Assistant User Creation step. It can also execute above the Setup Assistant. 
 
 ![](CasperSplash-launch.png)
 
-To make sure CasperSplash executes while the user is logged in, we need to install a LaunchDaemon.
+To make sure SplashBuddy executes while the user is logged in, we need to install a LaunchDaemon.
 
 It consists as a loop, running every 10 seconds that will:
 
-1. Check if CasperSplash exists
+1. Check if SplashBuddy exists
 2. Check if User is not _mbusersetup
 3. Check if User is on desktop (Finder process exists)
-4. Check if `~/Library/.CasperSplashDone` doesn't exist
+4. Check if `~/Library/Containers/io.fti.SplashBuddy/Data/Library/.SplashBuddyDone` doesn't exist
 
 If not, it will exit (and be re-executed 10 seconds later). 
 
-If yes, it will execute CasperSplash. Make sure you touch `~/Library/.CasperSplashDone` when user click on "Continue". Otherwise it will reopen every 10 seconds.
+If yes, it will execute SplashBuddy. Make sure you touch `~/Library/Containers/io.fti.SplashBuddy/Data/Library/.SplashBuddyDone` when user click on "Continue". Otherwise it will reopen every 10 seconds.
 
-### /Library/LaunchDaemons/io.fti.CasperSplash.launch.plist
+### /Library/LaunchDaemons/io.fti.SplashBuddy.launch.plist
 
 ```xml 
 <?xml version="1.0" encoding="UTF-8"?>
@@ -27,35 +27,35 @@ If yes, it will execute CasperSplash. Make sure you touch `~/Library/.CasperSpla
     <key>RunAtLoad</key>
     <true/>
     <key>Label</key>
-    <string>io.fti.CasperSplash.launch</string>
+    <string>io.fti.SplashBuddy.launch</string>
     <key>ProgramArguments</key>
     <array>
-        <string>/Library/CasperSplash/CasperSplash.launch.sh</string>
+        <string>/Library/Application Support/SplashBuddy/SplashBuddy.launch.sh</string>
     </array>
-    <key>StandardErrorPath</key>
-    <string>/Library/CasperSplash/CasperSplash.launch.err</string>
-    <key>StandardOutPath</key>
-    <string>/Library/CasperSplash/CasperSplash.launch.out</string>
 </dict>
 </plist>
 ```
 
-### /Library/CasperSplash/CasperSplash.launch.sh
+### /Library/SplashBuddy/SplashBuddy.launch.sh
 
 ```bash
 #!/bin/bash
-plist="/Library/LaunchDaemons/io.fti.CasperSplash.launch.plist"
 
 loggedInUser=$(/bin/ls -l /dev/console | /usr/bin/awk '{ print $3 }')
-app="/Library/CasperSplash/CasperSplash.app"
-doneFile="/Users/${loggedInUser}/Library/.CasperSplashDone"
+app="/Library/Application Support/SplashBuddy/SplashBuddy.app"
+doneFile="/Users/${loggedInUser}/Library/Containers/io.fti.SplashBuddy/Data/Library/.SplashBuddyDone"
 
 # Check if:
-# - CasperSplash binary exists (is fully installed)
+# - SplashBuddy binary exists (is fully installed)
 # - User is in control (not _mbusersetup)
 # - User is on desktop (Finder process exists)
+# - Application is not already running
+function IsRunning()
+{
+pgrep "SplashBuddy" && return 1 || return 0
+}
 
-if [ -f "$app"/Contents/MacOS/CasperSplash ] \
+if IsRunning && [ -f "$app"/Contents/MacOS/SplashBuddy ] \
 	&& [ "$loggedInUser" != "_mbusersetup" ] \
 	&& [ $(pgrep Finder | wc -l) -gt 0 ] \
 	&& [ ! -f "${doneFile}" ]; then
@@ -65,29 +65,20 @@ if [ -f "$app"/Contents/MacOS/CasperSplash ] \
 	# Remove and uninstall the LaunchDaemon
 	# 
 	# I suggest you create a Policy that will do the following
-	# it will ensure that CasperSplash restarts if interrupted
+	# it will ensure that SplashBuddy restarts if interrupted
 	# by a restart.
-	#
-	# Otherwise, uncomment the following:
-	#
-    #launchctl remove io.fti.CasperSplash.launch
-    #rm "$plist"
 
 fi
 
 exit 0
 ```
 
-### postinstall (or policy)
 
-```
-launchctl load /Library/LaunchDaemons/io.fti.CasperSplash.plist
-```
+### jamf "99 Remove SplashBuddy LaunchDaemon"
 
-### jamf "99 Remove CasperSplash LaunchDaemon"
-
-- Search for file at `/Library/LaunchDaemons/io.fti.CasperSplash.launch.plist`
-- Delete `/Library/LaunchDaemons/io.fti.CasperSplash.launch.plist` if found
-- Run Unix command `launchctl remove io.fti.CasperSplash.launch`
+- Search for file at `~/Library/Containers/io.fti.SplashBuddy/Data/Library/.SplashBuddyDone`
+- Delete `/Library/LaunchDaemons/io.fti.SplashBuddy.launch.plist`
+- Delete `/Library/Application Support/SplashBuddy`   (Optional if you don't want it to launch for every new user) 
+- Run Unix command `launchctl remove io.fti.SplashBuddy.launch`
 
 ![](LaunchDaemon-jamf-99remove.png)
