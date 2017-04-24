@@ -13,7 +13,7 @@ It consists as a loop, running every 10 seconds that will:
 
 If not, it will exit (and be re-executed 10 seconds later). 
 
-If yes, it will execute SplashBuddy. Make sure you touch `~/Library/Containers/io.fti.SplashBuddy/Data/Library/.SplashBuddyDone` when user click on "Continue". Otherwise it will reopen every 10 seconds.
+If yes, it will execute SplashBuddy. When the user clicks on "Continue" the app will touch  `~/Library/Containers/io.fti.SplashBuddy/Data/Library/.SplashBuddyDone`. This will stop the app from reopening every 10 seconds.
 
 ### /Library/LaunchDaemons/io.fti.SplashBuddy.launch.plist
 
