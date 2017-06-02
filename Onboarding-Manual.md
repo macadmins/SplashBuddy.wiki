@@ -105,6 +105,8 @@ To deploy SplashBuddy, you need to:
 1. Load the LaunchAgent which will, in turn, launch SplashBuddy 
 1. Relaunch SplashBuddy every 10 seconds as soon as user is logged in, until user clicked on Continue button (note: you can also touch `~/Library/Containers/io.fti.SplashBuddy/Data/Library/.SplashBuddyDone` or `sudo launchctl remove io.fti.SplashBuddy`)
 
+You will find in the root of the Assets folder the build_pkg.sh script which you can use to build the SplashBuddy package for you once you have modified the html files and the plist for your environment. See below for explanations of the customisation. 
+
 **Note**: it's your responsibility to uninstall SplashBuddy when the initial installation process is complete.
 
 ### Getting the Example Assets
@@ -190,4 +192,3 @@ You can embed any reference (images, CSS, other media) into `payload/Library/App
 ![][10]
 
 [10]: images/installing-splashbuddy/modifying-html.png
-
