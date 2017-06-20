@@ -1,6 +1,6 @@
-#Preparing for CasperSplash
+# Preparing for CasperSplash
 
-##CasperSplash components
+## CasperSplash components
 
 These components are required for CasperSplash to Execute properly:
 
@@ -10,7 +10,7 @@ These components are required for CasperSplash to Execute properly:
 - icons for each software
 - postinstall script
 
-##Launching at the right time
+## Launching at the right time
 
 This is were things are a bit tricky. CasperSplash should be launched when user is logged in.
 
