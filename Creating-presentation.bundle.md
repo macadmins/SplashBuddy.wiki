@@ -12,6 +12,8 @@ The structure of the package is:
 * `de.lproj`: German localization
 * `nl.lproj`: Dutch localization
 
+ℹ️ Only `/Library/Application Support/SplashBuddy/presentation.bundle/Base.lproj/index.html` is required.
+
 Inside each folder is `index.html` which will be displayed to the user. Any local resource used by `index.html` must be present in the localized folder. In other words. If the French localisation displays an image, it must exist in `fr.lproj`. It duplicates resources, but on the plus side it means you can have localized images too!
 
 Luckily, I provide [an example](https://github.com/ftiff/SplashBuddy/tree/master/Installer/payload/Library/Application%20Support/SplashBuddy/presentation.bundle) 🥇 
