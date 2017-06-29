@@ -1,4 +1,10 @@
-All assets must reside in `/Library/Application Support/SplashBuddy/`
+# TL;DR
+
+* At a minimum, provide the English (default) HTML file in `/Library/Application Support/SplashBuddy/presentation.bundle/Base.lproj/index.html`
+* Each resource (`<img>`…) must reside in `/Library/Application Support/SplashBuddy/presentation.bundle/Base.lproj/`
+* Add a localization by creating folder with the right [Locale ID](https://developer.apple.com/library/content/documentation/MacOSX/Conceptual/BPInternational/LanguageandLocaleIDs/LanguageandLocaleIDs.html#//apple_ref/doc/uid/10000171i-CH15-SW1). For example: `/Library/Application Support/SplashBuddy/presentation.bundle/fr.lproj/index.html` for French
+
+# More details
 
 When Localization support was added to SplashBuddy, we needed to find an elegant way to support different languages for the file, while making it optional. Fortunately, Apple has built in support for this. 
 
