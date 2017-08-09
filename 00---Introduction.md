@@ -1,0 +1,1 @@
+SplashBuddy is a macOS app.
