@@ -1,4 +1,4 @@
-# Onboarding Manual
+# Presentation
 
 ## Why SplashBuddy? 
 After enrolling a Mac client with Jamf Pro, the user usually gets no feedback on the policies and installations running in the background. This can be a frustrating experience for the user, applications and settings are ‘missing’. SplashBuddy solves this problem by showing the user a customizable screen with progress markers right after enrollment.

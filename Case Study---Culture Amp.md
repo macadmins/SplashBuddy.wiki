@@ -1,6 +1,9 @@
+#Case Study -- Culture Amp
+
 This page is to show you one way you can use SplashBuddy (SB) in your environment. 
 
 This deployment revolves around: 
+
 * Triggering SB after a DEP enrollment.
 * Running a small script that runs custom triggers in our JSS.
 * Allowing your user to go get Coffee and wait until the process is done or allowing them to get along with their work.
