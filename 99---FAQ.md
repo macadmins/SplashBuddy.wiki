@@ -22,10 +22,18 @@ To refresh the cache:
 
 ### I don't see the background (or I want to debug the app)
 
-The version from the "Releases" page is compiled as "Release. But by default, the Xcode project is set to run in "Debug" mode, meaning:
+The version from the "Releases" page is compiled as "Release", but Xcode project is by default in "Debug".
 
-- You won't see the background window
+**Debug Mode:**
+
+- No background window
 - SplashBuddy won't stay on top
+
+**Release Mode:**
+
+- Background window
+- Force Quit, app switcher are disabled
+- Use CMD+ALT+Q to quit SplashBuddy
 
 To change this behavior: 
 
