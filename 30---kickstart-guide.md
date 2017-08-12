@@ -99,7 +99,7 @@ If everything worked you should get:
 
 ### Step 5: Upload into Jamf Pro
 
-You need to upload the Splashbuddyinstaller-xxx.pkg into Jamf Pro. It must among the first policies that will be run at Enrollment Complete
+You need to upload the Splashbuddyinstaller-xxx.pkg into Jamf Pro. It must be among the first policies that will be run at Enrollment Complete.
 
 ### Have fun testing ....
 
