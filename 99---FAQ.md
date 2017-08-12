@@ -1,4 +1,4 @@
-### How does the ordering of software works?
+## How does the ordering of software works?
 
 SplashBuddy displays the Software in the order you specified in the `.plist`. 
 
@@ -9,7 +9,7 @@ An idea for the setup is:
 - Create an _Enrollment category (to group policies at top and better see how they flow)
 - Prefix enrollment policies with two digits incremented by 10 (eg. "00 SplashBuddy", "10 Microsoft Office")
 
-### I don't see the changes I just made in the `.plist`
+## I don't see the changes I just made in the `.plist`
 
 In theory, `.plist` files shouldn't be edited by hand and are cached by the system (using `cfprefsd`). 
 
@@ -20,7 +20,7 @@ To refresh the cache:
 - Run `sudo killall -HUP cfprefsd` in the terminal
 - Launch SplashBuddy again
 
-### I don't see the background (or I want to debug the app)
+## I don't see the background (or I want to debug the app)
 
 The version from the "Releases" page is compiled as "Release", but Xcode project is by default in "Debug".
 
