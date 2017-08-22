@@ -112,7 +112,7 @@ You will find in the root of the Assets folder the build_pkg.sh script which you
 ### Getting the Example Assets
 
 1. Go to [https://github.com/ftiff/SplashBuddy/releases](https://github.com/ftiff/SplashBuddy/releases) 
-1. Download the latest SplashBuddy-Installer.zip
+1. Download the latest SplashBuddy-Installer.zip and the SplashBuddy.app
 1. Unzip it
 
 ![][5]
