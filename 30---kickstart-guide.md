@@ -31,7 +31,7 @@ You then need to create the policies. I suggest the following:
 ## Step 2: Getting the Example Assets
 
 1. Go to [https://github.com/ftiff/SplashBuddy/releases](https://github.com/ftiff/SplashBuddy/releases) 
-1. Download the latest SplashBuddy-Installer.zip
+1. Download the latest SplashBuddy-Installer.zip & the SplashBuddy.app
 1. Unzip it
 
 ![](images/installing-splashbuddy/getting-the-example-assets.png)
