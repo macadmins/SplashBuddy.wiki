@@ -42,3 +42,15 @@ To change this behavior:
 3. Change Build Configuration to "Release"
 
 ![](images/Debug-vs-Release.png)
+
+## Where are the logs?
+
+You can see the logs using either one of these commands: 
+
+`log show --predicate "subsystem = 'io.fti.SplashBuddy'"  --last 10mn`
+
+or (equivalent to `tail -f`):
+
+`log stream --predicate "subsystem = 'io.fti.SplashBuddy'"`
+
+Add `--info` or `--debug` to see more logs.
