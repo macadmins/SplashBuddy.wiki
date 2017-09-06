@@ -69,7 +69,8 @@ packageName | String | Name of package ( from the convention `NAME-VERSION.pkg` 
 
 ### Presentation.bundle
 
-Standard HTML file. You can use CSS and Javascript. Refrain from using remote content.
+A set of localized HTML files. You can use CSS and Javascript. Refrain from using remote content.
+QuickStart: create `index.html` in `/Library/Application Support/SplashBuddy/presentation.bundle/en.lproj/`
 
 ### Icon files
 
