@@ -1,7 +1,7 @@
 # TL;DR
 
-* At a minimum, provide the English (default) HTML file in `/Library/Application Support/SplashBuddy/presentation.bundle/Base.lproj/index.html`
-* Each resource (`<img>`…) must reside in the `.lproj` folder corresponding to the localization (eg. `/Library/Application Support/SplashBuddy/presentation.bundle/Base.lproj/`)
+* At a minimum, provide the English (default) HTML file in `/Library/Application Support/SplashBuddy/presentation.bundle/en.lproj/index.html`
+* Each resource (`<img>`…) must reside in the `.lproj` folder corresponding to the localization (eg. `/Library/Application Support/SplashBuddy/presentation.bundle/en.lproj/`)
 * Add a localization by creating folder with the right [Locale ID](https://developer.apple.com/library/content/documentation/MacOSX/Conceptual/BPInternational/LanguageandLocaleIDs/LanguageandLocaleIDs.html#//apple_ref/doc/uid/10000171i-CH15-SW1). For example: `/Library/Application Support/SplashBuddy/presentation.bundle/fr.lproj/index.html` for French
 
 # More details
@@ -17,12 +17,12 @@ SplashBuddy expects `/Library/Application Support/SplashBuddy/presentation.bundl
 👍🏼 To open the bundle, right-click on it and hit "Show Package Contents"
 
 The structure of the package is:
-* `Base.lproj` contains the default (or fallback) language. For SplashBuddy, it is English. 
+* `en.lproj` contains the default (or fallback) language. For SplashBuddy, it is English. 
 * `fr.lproj`: French localization
 * `de.lproj`: German localization
 * `nl.lproj`: Dutch localization
 
-ℹ️ Only `/Library/Application Support/SplashBuddy/presentation.bundle/Base.lproj/index.html` is required.
+ℹ️ Only `/Library/Application Support/SplashBuddy/presentation.bundle/en.lproj/index.html` is required.
 
 Inside each folder is `index.html` which will be displayed to the user. Any local resource used by `index.html` must be present in the localized folder. In other words. If the French localisation displays an image, it must exist in `fr.lproj`. It duplicates resources, but on the plus side it means you can have localized images too!
 
