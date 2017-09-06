@@ -42,9 +42,6 @@ postinstall | `postinstall` script in the package to load the LaunchAgent
 Key         | Type | Use     |
 ------------|------|---------|
 applicationsArray | Array | See Below |
-assetPath | String | Absolute path to Assets |
-htmlPath | String | Relative path to html file |
-postInstallAssetPath | String | Relative path to script |
 
 #### applicationsArray
 ```xml
