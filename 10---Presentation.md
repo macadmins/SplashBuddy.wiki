@@ -16,6 +16,8 @@ For the end-user, the process will look like this:
 
 ## From a MacAdmin perspective
 
+All SplashBuddy does is parse `/var/log/jamf.log`. There is no other logic. It is up to you to create the necessary policies in Jamf Pro. 
+
 SplashBuddy relies on:
 
 1. Configuring and packaging SplashBuddy
