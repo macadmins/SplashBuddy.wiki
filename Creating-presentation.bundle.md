@@ -1,1 +1,0 @@
-![](https://cdn.shutterstock.com/shutterstock/videos/10734329/thumb/1.jpg?i10c=img.resize(height:160)test)
