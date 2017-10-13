@@ -36,7 +36,7 @@ You then need to create the policies. I suggest the following:
 
 ![](images/installing-splashbuddy/getting-the-example-assets.png)
 
-## Step 3: Prepairing SplashBuddy Assets
+## Step 3: Preparing SplashBuddy Assets
 
 Navigate to `payload/Library/Application Support/SplashBuddy` 
 
