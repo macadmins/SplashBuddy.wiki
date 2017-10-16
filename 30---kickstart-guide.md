@@ -1,5 +1,5 @@
 #  SplashBuddy Kickstart Guide
-![](images/installing-splashbuddy/SplashBuddy.png)
+![](images/installing-splashbuddy/SplashBuddy_512.png)
 
 ## Step 1: Configuring Jamf Pro
 
