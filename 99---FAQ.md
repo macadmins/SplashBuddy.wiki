@@ -20,28 +20,17 @@ To refresh the cache:
 - Run `sudo killall -HUP cfprefsd` in the terminal
 - Launch SplashBuddy again
 
-## I don't see the background (or I want to debug the app)
+## Hiding the Background
 
-The version from the "Releases" page is compiled as "Release", but Xcode project is by default in "Debug".
-
-**Debug Mode:**
-
-- No background window
-- SplashBuddy won't stay on top
-
-**Release Mode:**
-
-- Background window
-- Force Quit, app switcher are disabled
-- Use CMD+ALT+Q to quit SplashBuddy
-
-To change this behavior: 
+Before 1.1, you'll need to recompile the application as Debug:: 
 
 1. go to Product > Scheme > Edit Scheme… 
 2. Select "Run" in the left pane
 3. Change Build Configuration to "Release"
 
 ![](images/Debug-vs-Release.png)
+
+In 1.1+, launch the app with `hideBackground` set to `true`. See [60 Options](https://github.com/ftiff/SplashBuddy/wiki/60---Options)
 
 ## Where are the logs?
 
@@ -54,3 +43,4 @@ or (equivalent to `tail -f`):
 `log stream --predicate "subsystem = 'io.fti.SplashBuddy'"`
 
 Add `--info` or `--debug` to see more logs.
+

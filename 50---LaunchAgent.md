@@ -16,81 +16,17 @@ It consists as a loop, running every 10 seconds that will:
 
 If not, the script will exit (and be re-executed 10 seconds later). 
 
-If yes, it will launch SplashBuddy. When SplashBuddy terminates, it will create the file  `~/Library/Containers/io.fti.SplashBuddy/Data/Library/.SplashBuddyDone`. This will stop the app from reopening every 10 seconds.
+If yes, it will launch SplashBuddy. When SplashBuddy terminates, it will create the file  `~/Library/Containers/io.fti.SplashBuddy/Data/Library/.SplashBuddyDone`. This will stop the app from reopening every 10 seconds. You can also quit SplashBuddy with CMD+ALT+CTRL+Q.
 
 **Note**: You are responsible for removing the LaunchAgent and all assets from the system (see below).
 
 ### /Library/LaunchAgents/io.fti.SplashBuddy.launch.plist
 
-```xml 
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0">
-<dict>
-    <key>StartInterval</key>
-    <integer>10</integer>
-    <key>RunAtLoad</key>
-    <true/>
-    <key>Label</key>
-    <string>io.fti.SplashBuddy.launch</string>
-    <key>ProgramArguments</key>
-    <array>
-        <string>/Library/Application Support/SplashBuddy/SplashBuddy.launch.sh</string>
-    </array>
-</dict>
-</plist>
-```
+[io.fti.SplashBuddy.launch.plist](https://github.com/ftiff/SplashBuddy/blob/master/Installer/payload/Library/LaunchAgents/io.fti.SplashBuddy.launch.plist)
 
 ### /Library/SplashBuddy/SplashBuddy.launch.sh
 
-```bash
-#!/bin/bash
-
-# This file should be called by a LaunchAgent
-# Its goal is to ensure SplashBuddy only executes when user is on the desktop.
-
-# I suggest you create a Policy to Remove and uninstall the LaunchAgent
-# We cannot do it here as LaunchAgent are executed by the user.
-
-
-loggedInUser=$(python -c 'from SystemConfiguration import SCDynamicStoreCopyConsoleUser; import sys; username = (SCDynamicStoreCopyConsoleUser(None, None, None) or [None])[0]; username = [username,""][username in [u"loginwindow", None, u""]]; sys.stdout.write(username + "\n");')
-
-
-app="/Library/Application Support/SplashBuddy/SplashBuddy.app"
-doneFile="/Users/${loggedInUser}/Library/Containers/io.fti.SplashBuddy/Data/Library/.SplashBuddyDone"
-
-# Check if:
-# - SplashBuddy is not already running
-# - SplashBuddy is signed (is fully installed)
-# - User is in control (not _mbsetupuser)
-# - User is on desktop (Finder process exists)
-# - Done file doesn't exist
-
-function appInstalled {
-    codesign --verify "${app}" && return 0 || return 1
-}
-
-function appNotRunning {
-    pgrep SplashBuddy && return 1 || return 0
-}
-
-function finderRunning {
-    pgrep Finder && return 0 || return 1
-}
-
-if appNotRunning \
-	&& appInstalled \
-	&& [ "$loggedInUser" != "_mbsetupuser" ] \
-	&& finderRunning \
-	&& [ ! -f "${doneFile}" ]; then
-
-    open -a "$app"
-	
-fi
-
-exit 0
-
-```
+[SplashBuddy.launch.sh](https://github.com/ftiff/SplashBuddy/blob/master/Installer/payload/Library/Application%20Support/SplashBuddy/)
 
 
 ### Jamf Policy to Remove SplashBuddy
@@ -98,6 +34,6 @@ exit 0
 As an example, you might want to run a policy which will remove all SplashBuddy components from the system:
 
 - Trigger when file `~/Library/Containers/io.fti.SplashBuddy/Data/Library/.SplashBuddyDone` exists
-- Delete `/Library/LaunchAgent/io.fti.SplashBuddy.launch.plist`
 - Delete `/Library/Application Support/SplashBuddy` 
-- Run Unix command `launchctl remove io.fti.SplashBuddy.launch`
+- Run Unix command `launchctl disable io.fti.SplashBuddy.launch`
+- Delete `/Library/LaunchAgent/io.fti.SplashBuddy.launch.plist`
