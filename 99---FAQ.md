@@ -44,3 +44,9 @@ or (equivalent to `tail -f`):
 
 Add `--info` or `--debug` to see more logs.
 
+## Are the icon requirements strict? i.e. must be 128x128 and png?
+
+According to [Apple](https://developer.apple.com/documentation/appkit/nsimage):
+> The specific list of formats is dependent on the version of the operating system but includes many standard formats such as TIFF, JPEG, GIF, PNG, and PDF among others. 
+
+Icons will be scaled down and centered to 30x30. The best is to use 60x60 PNG or PDF formats if you can, to account for retina screens.
