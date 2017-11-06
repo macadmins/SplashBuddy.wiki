@@ -1,7 +1,7 @@
 # Options
 
 ## Continue Action (1.1+)
-The continue action will be added to the configuration plist for SplashBuddy. One of these items will be placed above the `<applicationArray>` (see the example below.)
+The continue action will be added to the configuration plist for SplashBuddy. One of these items will be placed above the `<applicationsArray>` (see the example below.)
 
 - `Restart`
 - `Shutdown`
