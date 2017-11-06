@@ -1,6 +1,7 @@
 # Options
 
 ## Continue Action (1.1+)
+The continue action will be added to the configuration plist for SplashBuddy. One of these items will be placed above the `<applicationArray>` (see the example below.)
 
 - `Restart`
 - `Shutdown`
@@ -8,6 +9,17 @@
 - Launch Application by setting a path, for example `/Applications/Enterprise Connect.app`
 - `Hidden`
 - `Quit`
+
+#### Example for Continue Action: (from io.fti.SplashBuddy.plist)
+```
+    <dict>
+	<key>assetPath</key>
+	<string>/Library/Application Support/SplashBuddy</string>
+	<key>continueAction</key>
+	<string>Restart</string>
+	<key>applicationsArray</key>
+	<array>
+```
 
 ## Hide Sidebar (1.1+)
 
