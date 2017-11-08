@@ -33,3 +33,4 @@ SplashBuddy only support a few localisations today for the interface, but feel f
 ### Dimensions
 
 ![](images/SplashBuddy-Webview-dimensions.png)
+Note: for 1.1, the dimensions are 570x600 + 60px bar overlay at bottom
