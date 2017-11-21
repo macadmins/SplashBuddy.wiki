@@ -36,7 +36,7 @@ In 1.1+, launch the app with `hideBackground` set to `true`. See [60 Options](ht
 
 You can see the logs using either one of these commands: 
 
-`log show --predicate "subsystem = 'io.fti.SplashBuddy'"  --last 10mn`
+`log show --predicate "subsystem = 'io.fti.SplashBuddy'"  --last 10m`
 
 or (equivalent to `tail -f`):
 
