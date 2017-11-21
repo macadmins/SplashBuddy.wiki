@@ -36,4 +36,4 @@ As an example, you might want to run a policy which will remove all SplashBuddy 
 - Trigger when file `~/Library/Containers/io.fti.SplashBuddy/Data/Library/.SplashBuddyDone` exists
 - Delete `/Library/Application Support/SplashBuddy` 
 - Run Unix command `launchctl disable io.fti.SplashBuddy.launch`
-- Delete `/Library/LaunchAgent/io.fti.SplashBuddy.launch.plist`
+- Delete `/Library/LaunchAgents/io.fti.SplashBuddy.launch.plist`
