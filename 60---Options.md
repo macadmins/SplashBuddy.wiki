@@ -34,6 +34,6 @@ For debug purposes, you can hide the background by setting `hideBackground` to t
 You set it in the `plist` or use use it as a flag while launching the app: 
 `SplashBuddy.app/Contents/MacOS/SplashBuddy -hideBackground true`
 
-## Other Options
+## Other Options
 
 - Quit SplashBuddy and set `.SplashBuddyDone` by using CMD+ALT+CTRL+Q
