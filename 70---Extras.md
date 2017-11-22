@@ -62,7 +62,7 @@ Once you've set the variables in the $4 and $5 parameters, the script works by f
         <key>iconRelativePath</key>
         <string>FV2.png</string>
         <key>packageName</key>
-        <string>disk_encryption</string>
+        <string>enable_fv</string>
     </dict>
 
 Keep in mind that the fake package name set in the parameter 5 field in your scripts needs to follow the SplashBuddy package guidelines, e.g. `name-version.pkg`, but your plist entry only needs the name of the package, and nothing else. You just need to make sure that the names match between your plist and your 01 and z02 parameter 5 variables.
