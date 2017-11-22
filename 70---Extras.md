@@ -18,11 +18,11 @@
 
 ### Details:
 
-The way SplashBuddy works is that it reads your jamf.log and looks for the package names you specify in your `io.fti.SplashBuddy.plist`. In order to get SplashBuddy to recognize and display policies that don't have packages in them - like a script or a disk encryption configuration - the same package information needs to be inserted into the `jamf.log` so SplashBuddy can read it, and that is what this script does.
+The way SplashBuddy works is that it reads your `jamf.log` and looks for the package names you specify in your `io.fti.SplashBuddy.plist`. In order to get SplashBuddy to recognize and display policies that don't have packages in them - like a script or a disk encryption configuration - the same package information needs to be inserted into the `jamf.log` so SplashBuddy can read it, and that is what this script does.
 
-The script uses Jamf script parameter $4 to identify when the install starts and stops (the orange and green jellies), and script parameter $5 to insert the name of the package into the jamf.log. You don't need to touch the script itself, everything is handled by the script as-is, and the variables are set with the $4 and $5 script parameters.
+The script uses Jamf script parameter $4 to identify when the install starts and stops (the orange and green jellies), and script parameter $5 to insert the name of the package into the `jamf.log`. You don't need to touch the script itself, everything is handled by the script as-is, and the variables are set with the $4 and $5 script parameters.
 
-Once you've set the variables in the $4 and $5 parameters, the script works by first running once with the "Install" and your package name variables and inserts them into the jamf.log so that SplashBuddy reads them and turns on the orange jelly for that package. Then your non-package policy runs, and then the second script runs, with the "Installed" and your package name variables, inserts them into the jamf.log where SplashBuddy reads them, sets the green jelly, then moves onto the next policy.
+Once you've set the variables in the $4 and $5 parameters, the script works by first running once with the "Install" and your package name variables and inserts them into the jamf.log so that SplashBuddy reads them and turns on the orange jelly for that package. Then your non-package policy runs, and then the second script runs, with the "Installed" and your package name variables, inserts them into the `jamf.log` where SplashBuddy reads them, sets the green jelly, then moves onto the next policy.
 
 ### Instructions:
 
