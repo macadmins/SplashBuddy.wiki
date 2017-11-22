@@ -9,7 +9,7 @@
 ### TL;DR
 
 - **Do not modify the script itself!** Duplicate the script, prefix one with 01 and the other with z02
-- Upload both scripts to your JSS - set "01sb_ghost_pkg.sh" to Before, and "z02sb_ghost_pkg.sh" to After
+- Upload both scripts to your JSS - set `01sb_ghost_pkg.sh` to Before, and `z02sb_ghost_pkg.sh` to After
 - In the JSS, set labels for the $4 and $5 parameters - "Status" and "Package Name", respectively, on both scripts
 - Create your policy, then add both scripts to it
 - In the policy, set the $4 and $5 parameters in both scripts
