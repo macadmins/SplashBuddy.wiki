@@ -14,8 +14,8 @@ SoftwareArray is continuously evaluated and the following notifications are set:
 - ErrorWhileInstalling
 - Processing
 
-![](/Users/fti/Git/SplashBuddy.wiki/images/SB_SoftwareArray.png)
+![](images/SB_SoftwareArray.png)
 
 These notifications are caught by the GUI and actions are performed:
 
-![](/Users/fti/Git/SplashBuddy.wiki/images/SB_SoftwareArray_Actions.png)
+![](images/SB_SoftwareArray_Actions.png)
