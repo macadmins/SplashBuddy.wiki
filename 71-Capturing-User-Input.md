@@ -40,19 +40,19 @@ Inside the form there are many different options available, below breaks down ea
 These options are for use with the `<input />` tag.
 
 | Option | Use | Example | Reference |
-|--------:|-----|--------|----------:|
-| Placeholder | Set a placeholder to provide a description for the field prior to user inserting values. | `placeholder='Johhny Appleseed'` | More |
-| Value | Set a value to the input prior to user's interaction | `value='Johhny Appleseed'` | More |
-| Disabled | This disables the element, you can enable it via. script, or keep is disabled. | `disabled` | More |
-| Type | This is the type of input values expected, current options are `text`, `radio`, or `checkbox` | `type='text'` | More |
+|--------:|-----|--------|:----------|
+| Placeholder | Set a placeholder to provide a description for the field prior to user inserting values. | `placeholder='Johhny Appleseed'` | [Info](https://www.w3schools.com/tags/att_input_placeholder.asp) |
+| Value | Set a value to the input prior to user's interaction | `value='Johhny Appleseed'` | [Info](https://www.w3schools.com/tags/att_input_value.asp) |
+| Disabled | This disables the element, you can enable it via. script, or keep is disabled. | `disabled` | [Info](https://www.w3schools.com/tags/att_input_disabled.asp) |
+| Type | This is the type of input values expected, current options are `text`, `radio`, or `checkbox` | `type='text'` | [Info](https://www.w3schools.com/tags/att_input_type.asp) |
 
 **_Radio Example Below_**
 
 **Type specific options**
 
 | Option | Use | Example | Reference |
-|-------:|-----|---------|-----------|
-| checked | For use in _checkbox_ type only, use this to set the default value | `<input type='checkbox' name='model' checked />` | More |
+|-------:|-----|---------|:----------|
+| checked | For use in _checkbox_ type only, use this to set the default value | `<input type='checkbox' name='model' checked />` | [Info](https://www.w3schools.com/tags/att_input_checked.asp) |
 
 #### Select Options
 Select is another method of capturing user input, this is a drop down list the user can select from.
@@ -147,4 +147,4 @@ exit 0
 ## Known issues
 * **Password type is not supported**
     * Possible solution is using Public Key Encryption to encrypt user's sensitive data before being saved.
-* Email type is not supported currently
+* Only the type options of `radio`, `checkbox`, and `text` are currently supported.
