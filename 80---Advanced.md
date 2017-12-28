@@ -47,7 +47,65 @@ SoftwareArray is continuously evaluated and the following notifications are set:
 - ErrorWhileInstalling
 - Processing
 
-![](images/SB_SoftwareArray.png)
+```                                                                         
+                                                                            
+                                                                            
+                                                                            
+  ┌─────────────┐                                                           
+  │             │                                                           
+  │    plist    │       ┌────────────────────────┐   ┌────────────────────┐ 
+  │             │       │      All Software      │   │                    │▒
+  └─────────────┘   ┌──▶│ [canContinue == false] │──▶│    CanContinue     │▒
+         │          │   │ successfully installed │   │                    │▒
+         ▼          │   └────────────────────────┘   └────────────────────┘▒
+  ┌─────────────┐   │                                 ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
+  │             │   │                                                       
+  │SoftwareArray│───┴───────────────────────┐                               
+  │             │                           ▼                               
+  └─────────────┘                           Λ                               
+         ▲                                 ╱ ╲                              
+         │                                ╱   ╲                             
+  ┌─────────────┐              ┌─────────▕ OR  ▏────────────┐               
+  │             │              │          ╲   ╱             │               
+  │  jamf.log   │              │           ╲ ╱              │               
+  │             │              │            V               │               
+  └─────────────┘              ▼                            ▼               
+                    ┌────────────────────┐     ┌────────────────────────┐   
+                    │                    │▒    │All Software from plist │   
+                    │     Processing     │▒    │installed (successfully │   
+                    │                    │▒    │        or not)         │   
+                    └────────────────────┘▒    └────────────────────────┘   
+                     ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒                 │               
+                                                            │               
+                              ┌─────────────────────────────┤               
+                              │                             │               
+                              │                             │               
+                              ▼                             │               
+                              Λ                             ▼               
+                             ╱ ╲                 ┌────────────────────┐     
+                            ╱   ╲                │                    │▒    
+               ┌───────────▕ OR  ▏─────────┐     │   DoneInstalling   │▒    
+               │            ╲   ╱          │     │                    │▒    
+               │             ╲ ╱           │     └────────────────────┘▒    
+               │              V            │      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒    
+               │                           │                                
+               │                           │                                
+               │                           │                                
+               ▼                           ▼                                
+  ┌────────────────────────┐  ┌────────────────────────┐                    
+  │  One or more software  │  │   All Software from    │                    
+  │   failed to install    │  │ jamf.log successfully  │                    
+  │                        │  │       installed        │                    
+  └────────────────────────┘  └────────────────────────┘                    
+               │                           │                                
+               ▼                           ▼                                
+    ┌────────────────────┐      ┌────────────────────┐                      
+    │                    │▒     │                    │▒                     
+    │ErrorWhileInstalling│▒     │     AllSuccess     │▒                     
+    │                    │▒     │                    │▒                     
+    └────────────────────┘▒     └────────────────────┘▒                     
+     ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒                     
+```                                                                         
 
 These notifications are caught by the GUI and actions are performed:
 
