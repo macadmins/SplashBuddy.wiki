@@ -34,3 +34,4 @@ SplashBuddy only support a few localisations today for the interface, but feel f
 
 ![](images/SplashBuddy-Webview-dimensions.png)
 Note: for 1.1, the dimensions are 570x600 + 60px bar overlay at bottom
+Note: If you are inserting a video, a resolution of 570x377 will fill the presentation boarders left to right.
