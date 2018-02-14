@@ -1,4 +1,4 @@
-# How to Capture User's Input
+# How to Capture User's Input (1.3)
 These components are required for SplashBuddy to capture the user's input:
 * SplashBuddy and it's required components
     * This would need to be compiled from the UserInput branch currently.

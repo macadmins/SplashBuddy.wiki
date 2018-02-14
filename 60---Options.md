@@ -34,6 +34,31 @@ For debug purposes, you can hide the background by setting `hideBackground` to t
 You set it in the `plist` or use use it as a flag while launching the app: 
 `SplashBuddy.app/Contents/MacOS/SplashBuddy -hideBackground true`
 
+## Flag files (1.2+)
+
+During execution, SplashBuddy will write some tag files to `/var/tmp/SplashBuddy/`. It's helpful to write Extension Attributes to monitor execution of SplashBuddy, and eventually have a policy to delete it.
+
+- **CriticalDone**: All critical softwares are installed
+- **ErrorWhileInstalling**: Errors while installing
+- **AllInstalled**: All software is installed (failed or success)
+- **AllSuccessfullyInstalled**: (All software is sucessfully installed)
+
+ℹ️ `/var/tmp/SplashBuddy/` folder will be owned by the first user executing SplashBuddy. It has not been tested for multiple users.
+
+## Lab Mode (1.2+)
+
+With` labMode` set to `true`, SplashBuddy will automatically display `complete.html` from `presentation.bundle/xx.lproj/` when all software is done installing (successfully or not).
+
+Ideal when you deploy to multiple computers in a lab setting and want a quick way to see when everything is done.
+
+```
+	<dict>
+	<key>labMode</key>
+	<true/>
+	<key>applicationsArray</key>
+	<array>
+```
+
 ## Other Options
 
 - Quit SplashBuddy and set `.SplashBuddyDone` by using CMD+ALT+CTRL+Q
