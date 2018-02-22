@@ -62,4 +62,4 @@ Here you can change the `<img src=[...]>` and the content below it.
 
 ![](images/SplashBuddy1.1-webview-dimensions.png)
 
-📝 for 1.0, the dimensions were 561x405px. If you are inserting a video, a resolution of 570x377 will fill the presentation boarders left to right.
+📝 For 1.0, the dimensions were 561x405px. If you are inserting a video, a resolution of 570x377 will fill the presentation borders left to right.
