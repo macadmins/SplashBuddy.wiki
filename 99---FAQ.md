@@ -1,4 +1,4 @@
-## How does the ordering of software works?
+## How does the ordering of software work?
 
 SplashBuddy displays the Software in the order you specified in the `.plist`. 
 
