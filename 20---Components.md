@@ -62,7 +62,7 @@ applicationsArray | Array | See Below |
 Key         | Type | Use     | Example |
 ------------|------|---------|---------|
 canContinue | Bool | Continue button will activate when *all* applications with `canContinue = false` are installed (ask yourself: "_Can_ the user _continue_ if this software is not yet installed?" YES/NO) | true |
-displayName | String | Name of the application, displayed to the user | Google Chrome |
+displayName | String | Name of the application, displayed to the user | Google Chrome | [Note this is displayed via html.  Special characters may need some thought i.e. &amp; =`&amp;`]
 description | String | Second line displayed to the user | Browser |
 iconRelativePath | String | filename for icon | googlechrome.png |
 packageName | String | Name of package ( from the convention `NAME-VERSION.pkg` -- use only NAME) | GoogleChrome |
