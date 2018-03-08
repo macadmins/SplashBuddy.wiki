@@ -1,7 +1,7 @@
 # How to Capture User's Input (1.3)
 These components are required for SplashBuddy to capture the user's input:
 * SplashBuddy and it's required components
-    * This would need to be compiled from the UserInput branch currently.
+    * This would need to be compiled from the [Userinput](https://github.com/Shufflepuck/SplashBuddy/tree/userinput) branch currently.
 * `form.html` inside the `presentation.bundle` under your localized language.
 
 These components are optional for SplashBuddy to capture the user's input:
