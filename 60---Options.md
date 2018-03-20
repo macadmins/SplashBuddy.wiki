@@ -10,17 +10,6 @@ The continue action will be added to the configuration plist for SplashBuddy. On
 - `Hidden`
 - `Quit`
 
-#### Example for Continue Action: (from io.fti.SplashBuddy.plist)
-```
-    <dict>
-	<key>assetPath</key>
-	<string>/Library/Application Support/SplashBuddy</string>
-	<key>continueAction</key>
-	<string>Restart</string>
-	<key>applicationsArray</key>
-	<array>
-```
-
 ## Hide Sidebar (1.1+)
 
 You can hide the sidebar by setting `hideSidebar` to `true`
