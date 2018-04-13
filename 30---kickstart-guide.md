@@ -93,7 +93,7 @@ Each item in the list is a dictionary (dict) and has the following keys:
 Please double check all the above, then execute the `build_pkg.sh` located in the Installer folder in the Terminal.
 ![](images/installing-splashbuddy/build_pkg.png)
 
-If everything worked you should get: 
+If everything worked you should get the Splashbuddyinstaller-xxx.pkg under the scripts folder: 
 
 ![](images/installing-splashbuddy/Splashbuddy-pkg.png)
 
@@ -102,7 +102,6 @@ If everything worked you should get:
 You need to upload the Splashbuddyinstaller-xxx.pkg into Jamf Pro. It must be among the first policies that will be run at Enrollment Complete.
 
 ### Have fun testing ....
-
 
 
 
