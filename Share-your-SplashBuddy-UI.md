@@ -6,6 +6,6 @@ Well here it is!
 To start things off, here's mine.
 
 ![](https://github.com/Shufflepuck/SplashBuddy/blob/master/Assets/secrid_splashbuddy.jpeg)
+Mike (@mike.vos)<br><br>
 
-Look forward to seeing yours!<br><br>
-Mike (@mike.vos)
+Look forward to seeing yours!
