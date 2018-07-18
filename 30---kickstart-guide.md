@@ -43,7 +43,7 @@ Navigate to `payload/Library/Application Support/SplashBuddy`
 Here reside:
 
 1. The SplashBuddy application, need to be copied into:
-2. `/installer/payload/Library/Application Support/SplashBuddy/`(`SplashBuddy.app`)
+    `/installer/payload/Library/Application Support/SplashBuddy/`(`SplashBuddy.app`)
 1. The script that will launch SplashBuddy:  `SplashBuddy.launch.sh` (called by the LaunchAgent)
 1. The HTML bundle that will be displayed to the user: `presentation.bundle` (and optional localizations: `XX.lproj` subfolders, where XX is the two letter language code). For further customization of the presentation.html or localization please [see the Manual](40---presentation.bundle.md).
 1. Application icons (128x128px in PNG format)
