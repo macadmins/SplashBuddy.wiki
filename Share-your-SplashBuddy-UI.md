@@ -8,3 +8,5 @@ To start things off, here's mine.
 ![](https://github.com/Shufflepuck/SplashBuddy/blob/master/Assets/secrid_splashbuddy.jpeg)
 
 Look forward to seeing yours!!
+
+![](https://www.dropbox.com/s/n783z32yfs6vn3k/AIG%20Onboarding.gif?dl=0)
