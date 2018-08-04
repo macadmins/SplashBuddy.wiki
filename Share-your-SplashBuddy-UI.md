@@ -9,5 +9,6 @@ To start things off, here's mine.
 
 Look forward to seeing yours!!
 
-@moe_jamf_on_it;
-![](https://1drv.ms/u/s!AnrFHPe82VvRhEALMG29JELwp3fR)
+@moe_jamf_on_it;<br>
+![](https://qputqw.dm.files.1drv.com/y4mZhFQbPUfmp9DpKFyybOpla4VjMtYQoytNxjvHm5RvVbO7IVC7sp-EbaQq1wFwfQvVvs6XPRgsGjGIX-U_neIty8e_54Z6F7TDrRFNh3k_sQSB88ohZN_gme2I_YiACmEvgPdg25m0tGiPhzME8k8zw65bTeCzJrr5oKs69MroHGWnjIrNXKfdqqMJYmXsQVi6Lbnzm1Hyi04c6amDSiEYg/AIG%20Onboarding.gif?psid=1)
+
