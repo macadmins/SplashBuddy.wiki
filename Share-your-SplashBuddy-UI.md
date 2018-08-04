@@ -10,5 +10,5 @@ To start things off, here's mine.
 Look forward to seeing yours!!
 
 @moe_jamf_on_it;<br>
-![](https://thumb.ibb.co/gsMfgK/AIG_Onboarding.gif)
+![](https://preview.ibb.co/nnHxTz/AIG_Onboarding.gif)
 
