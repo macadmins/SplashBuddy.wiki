@@ -1,4 +1,4 @@
-### If you got it, flaunt it!
+![](https://github.com/Secrid/SplashBuddy-Builds/blob/develop/moe_jamf._on_itgif.gif?raw=true)### If you got it, flaunt it!
 
 Phillip Boushy (@prbsparx on Slack) prompted the idea to have a page for people to share their SplashBuddy UI's.<br>
 Well here it is!
