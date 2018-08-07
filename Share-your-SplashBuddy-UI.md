@@ -10,5 +10,4 @@ To start things off, here's mine.
 Look forward to seeing yours!!
 
 @moe_jamf_on_it;<br>
-![](https://www.dropbox.com/s/807xijqf5p2lfmr/Photo%20Aug%2007%2C%208%2059%2050%20AM.gif?dl=0)
-
+![](https://preview.ibb.co/nnHxTz/AIG_Onboarding.gif)
