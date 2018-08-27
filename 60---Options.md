@@ -9,6 +9,13 @@ The continue action will be added to the configuration plist for SplashBuddy. On
 - Launch Application by setting a path, for example `/Applications/Enterprise Connect.app`
 - `Hidden`
 - `Quit`
+```
+<dict>
+	<key>continueAction</key>
+	<string>Restart</string>
+	<key>applicationsArray</key>
+	<array>
+```
 
 
 
