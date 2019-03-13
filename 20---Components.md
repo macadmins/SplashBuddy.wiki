@@ -65,7 +65,7 @@ canContinue | Bool | Continue button will activate when *all* applications with 
 displayName | String | Name of the application, displayed to the user [Note this is displayed via html.  Special characters may need some thought i.e. &amp; =`&amp;`] | Google Chrome | 
 description | String | Second line displayed to the user | Browser |
 iconRelativePath | String | filename for icon | googlechrome.png |
-packageName | String | Name of package ( from the convention `NAME-VERSION.pkg` -- use only NAME) | GoogleChrome |
+packageName | String | Name of package ( from the convention `NAME-VERSION.pkg` -- use only NAME). Note: the Package name can only contain alphanumerical characters, dot (.) and underscores(_) | GoogleChrome |
 
 ### Presentation.bundle
 
