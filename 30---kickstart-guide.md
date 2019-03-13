@@ -71,7 +71,7 @@ Each item in the list is a dictionary (dict) and has the following keys:
 * **description**: the second display line (see next screenshot). Can be used for more detail
 * **displayName**: the name of the software
 * **iconRelativePath**: a 128x128px PNG icon residing in `/Library/Application Support/SplashBuddy/`
-* **packageName**: the name of the package (currently it is [packageName]-version.pkg -- eg. "Google Chrome-57.0.2987.98.pkg" needs "Google Chrome”)
+* **packageName**: the name of the package (currently it is [packageName]-version.pkg -- eg. "Google Chrome-57.0.2987.98.pkg" needs "Google Chrome”). Note: the Package name can only contain alphanumerical characters, dot (.) and underscores(_)
 
 1. Select the first item in the list, labeled "0"
 2. Copy and Paste to use this as a template. Do not modify the Class (it should be Dictionary).
@@ -102,7 +102,6 @@ If everything worked you should get the Splashbuddyinstaller-xxx.pkg under the s
 You need to upload the Splashbuddyinstaller-xxx.pkg into Jamf Pro. It must be among the first policies that will be run at Enrollment Complete.
 
 ### Have fun testing ....
-
 
 
 
