@@ -5,7 +5,7 @@ Well here it is!
 
 To start things off, here's mine.
 
-![](https://github.com/Shufflepuck/SplashBuddy/blob/master/Assets/secrid_splashbuddy.jpeg)
+![](https://github.com/macadmins/SplashBuddy/raw/main/Assets/secrid_splashbuddy.jpeg)
 
 Look forward to seeing yours!!
 
